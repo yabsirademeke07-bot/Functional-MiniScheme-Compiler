@@ -115,8 +115,8 @@ This project implements a complete mini-compiler from scratch in Python for **Mi
 ---
 
 ## 6. Group 6 Members & Role Division
-- **Member 1 (ስም እና ID ጻፍ):** `scanner.py` — Lexical Analysis (Regex & Tokenization)
-- **Member 2 (ስም እና ID ጻፍ):** `parser.py` — Syntax Analysis (CFG & AST)
-- **Member 3 (ስም እና ID ጻፍ):** `semantic.py` — Semantic Analysis (Symbol Table & Type Checking)
-- **Member 4 (ስም እና ID ጻፍ):** `codegen.py` — Intermediate Code (TAC Generator & VM)
-- **Member 5 (ስም እና ID ጻፍ):** `main.py`, `tests.py`, `README.md` — Testing & Documentation
+- **Member 1 ( Yabsira Demeke  ,  ID=MAU1601288):** `scanner.py` — Lexical Analysis (Regex & Tokenization)
+- **Member 2 ( Getaneh Markie  ,  ID=MAU1600605):** `parser.py` — Syntax Analysis (CFG & AST)
+- **Member 3 ( Asresach Adugna ,  ID=MAU1600170):** `semantic.py` — Semantic Analysis (Symbol Table & Type Checking)
+- **Member 4 ( Yilkal Demeke   ,  ID=MAU1601342):** `codegen.py` — Intermediate Code (TAC Generator & VM)
+- **Member 5 ( Akililu Ayka     ,  ID=MAU160090):** `main.py`, `tests.py`, `README.md` — Testing & Documentation
